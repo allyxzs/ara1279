@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" role="img" aria-label="Training cost vs benefit by scenario">
+<rect width="880" height="480" fill="#171106"/><text x="40" y="46" font-family="monospace" font-size="23" font-weight="700" fill="#f7ead0">ARA 1279 — Training cost vs. benefit by scenario</text>
+<rect x="40" y="62" width="18" height="18" rx="4" fill="#8a6d1f"/><text x="66" y="77" font-family="monospace" font-size="15" fill="#e8d9b0">total cost</text><rect x="190" y="62" width="18" height="18" rx="4" fill="#e3b93e"/><text x="216" y="77" font-family="monospace" font-size="15" fill="#e8d9b0">estimated benefit</text>
+<text x="40" y="124" font-family="monospace" font-size="17" font-weight="700" fill="#f7ead0">Conservative · ROI -13.6%</text>
+<rect x="40" y="134" width="139.9" height="26" rx="8" fill="#8a6d1f"/><text x="191.9" y="152" font-family="monospace" font-size="15" fill="#ffffff">20526</text>
+<rect x="40" y="168" width="120.9" height="26" rx="8" fill="#e3b93e"/><text x="172.9" y="186" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">17729</text>
+<text x="40" y="242" font-family="monospace" font-size="17" font-weight="700" fill="#f7ead0">Base · ROI 99.5%</text>
+<rect x="40" y="252" width="134.6" height="26" rx="8" fill="#8a6d1f"/><text x="186.6" y="270" font-family="monospace" font-size="15" fill="#ffffff">19752</text>
+<rect x="40" y="286" width="268.6" height="26" rx="8" fill="#e3b93e"/><text x="320.6" y="304" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">39398</text>
+<text x="40" y="360" font-family="monospace" font-size="17" font-weight="700" fill="#f7ead0">Optimistic · ROI 258.4%</text>
+<rect x="40" y="370" width="131.1" height="26" rx="8" fill="#8a6d1f"/><text x="183.1" y="388" font-family="monospace" font-size="15" fill="#ffffff">19236</text>
+<rect x="40" y="404" width="470.0" height="26" rx="8" fill="#e3b93e"/><text x="522.0" y="422" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">68947</text>
+</svg>
