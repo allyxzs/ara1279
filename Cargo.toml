@@ -1,0 +1,18 @@
+[package]
+name = "ara1279"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1279 Internal Training Simulator - local training scenario and cost simulation, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1279"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1279"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
